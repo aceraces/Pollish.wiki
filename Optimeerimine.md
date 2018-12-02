@@ -1,7 +1,7 @@
-## Optimeerimine
-# Enne optimeerimist:
+# Optimeerimine
+## Enne optimeerimist:
 
 
-PageSpeed index : 
-Mobile : 79
-Desktop : 100
+PageSpeed index :  
+Mobile : 79  
+Desktop : 100  
