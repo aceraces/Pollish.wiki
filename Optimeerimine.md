@@ -27,7 +27,8 @@
 ## Why most of the stuff that popped up, we couldn't deal with:  
 In the 3rd recommendation, we couldn't delete any more than what we already had.  
 For properly sizing images, we added 50x50 and 100x100 images, where it was needed, we still have the sizing error, because in jumbotron, we cannot actually use static image size, since it is responsive to 100% image size.  
-And for eliminating render-blocking rescources, the only noticable size differences are with premade .js and .css files from Bootstrap and Google. One option would be to get rid of them completely and handwrite them, which we are not going to do. So we will consider this as optimized for now.
+And for eliminating render-blocking rescources, the only noticable size differences are with premade .js and .css files from Bootstrap and Google. One option would be to get rid of them completely and handwrite them, which we are not going to do. So we will consider this as optimized for now. 
+What we did tho, was to move one of the .js files, that was only used under stats to be only there. Which made all other pages slightly faster.
 ## Stats afterwards 
     External Object        QTY    Size    Download @ 56K (seconds)
     Total HTML:	        1    7238     1.64  
