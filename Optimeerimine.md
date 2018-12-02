@@ -31,19 +31,21 @@ And for eliminating render-blocking rescources, the only noticable size differen
 What we did tho, was to move one of the .js files, that was only used under stats to be only there. Which made all other pages slightly faster.
 ## Stats afterwards 
     External Object        QTY    Size    Download @ 56K (seconds)
-    Total HTML:	        1    7238     1.64  
-    Total HTML Images:	1    15038    3.20   
+    Total HTML:	        1    7138     1.62  
+    Total HTML Images:	1    16686    3.73   
     Total CSS Images:	0    0        0.00  
-    Total Images:	        1    15038    3.20   
-    Total Scripts:	        4    87868    18.31  
+    Total Images:	        1    16686    3.73   
+    Total Scripts:	        4    40231    8.62  
     Total CSS imports:	0    0        0.00  
     Total Frames:	        0    0        0.00  
     Total Iframes:	        0    0        0.00  
  
     Total HTTP Requests : 6
-    Total Size : 110144 bytes
-    Download time @ 56K : 23.15 seconds
+    Total Size : 64055 bytes
+    Download time @ 56K : 13.97 seconds 
+    Size won : 46089 bytes
+    Time won : 9.18 seconds
 
     PageSpeed index :  
-    Mobile : 79  
-    Desktop : 100  
+    Mobile : 82 (+3)  
+    Desktop : 100 (+0)  
