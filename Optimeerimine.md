@@ -10,6 +10,10 @@
     Total CSS imports:	0    0        0.00  
     Total Frames:	        0    0        0.00  
     Total Iframes:	        0    0        0.00  
+ 
+    Total HTTP Requests : 6
+    Total Size : 110144 bytes
+    Download time @ 56K : 23.15 seconds
 
     PageSpeed index :  
     Mobile : 79  
