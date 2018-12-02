@@ -18,3 +18,8 @@
     PageSpeed index :  
     Mobile : 79  
     Desktop : 100  
+
+## Recommendations : 
+1. Eliminate render-blocking rescources  
+2. Properly size images  
+3. Defer unused CSS  
