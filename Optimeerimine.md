@@ -1,5 +1,5 @@
 ## Optimeerimine
-#Enne optimeerimist:
+# Enne optimeerimist:
 
 
 PageSpeed index : 
