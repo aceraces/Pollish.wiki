@@ -19,16 +19,13 @@
     Mobile : 79  
     Desktop : 100  
 
-## Recommendations : 
-1. Eliminate render-blocking rescources  
-2. Properly size images  
-3. Defer unused CSS  
+##Soovitused
+1.	Eemaldada renderdamist blokeerivad ressursid
+2.	Anda piltidele sobivad mõõtmed
+3.	Viivitada kasutamata CSS’iga
+##Probleemid
+Esiteks, me ei saanud midagi rohkemat kustutada, nagu oli soovitatud kolmandas punktis. Piltidele sobivate suuruste andmiseks andsime neile mõõtmed 50x50 ja 100x100 sinna, kuhu oli vaja. Meil on endiselt mõõtmetest tulenev error, sest me ei saa kasutada staatilist pildi suurust (see on responsiivne 100%-lisele pildi suurusele). Mis puudutab renderdamsit blokeerivaid ressursse, siis ainukene märgatav suuruse vahe tuleneb juba eelnevalt valmis tehtud js. ja .css Bootsrap ning Google failidest. Üks võimalus oleks nendest failidest täielikult loobuda ning kirjutada need iseseisvalt. Viimase ajanõudva iseloomu poolest jätame selle nii, nagu on ja loeme selle kui optimiseerituks (hetkel). Lisaks, liigutasime ühte .js faili, mis oli ainult „stats“ide all kasutuses. See tegi kõik teised lehed veidikene kiiremaks.
 
-## Why most of the stuff that popped up, we couldn't deal with:  
-In the 3rd recommendation, we couldn't delete any more than what we already had.  
-For properly sizing images, we added 50x50 and 100x100 images, where it was needed, we still have the sizing error, because in jumbotron, we cannot actually use static image size, since it is responsive to 100% image size.  
-And for eliminating render-blocking rescources, the only noticable size differences are with premade .js and .css files from Bootstrap and Google. One option would be to get rid of them completely and handwrite them, which we are not going to do. So we will consider this as optimized for now. 
-What we did tho, was to move one of the .js files, that was only used under stats to be only there. Which made all other pages slightly faster.
 ## Stats afterwards 
     External Object        QTY    Size    Download @ 56K (seconds)
     Total HTML:	        1    7138     1.62  
