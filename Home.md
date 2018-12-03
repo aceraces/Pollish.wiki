@@ -4,4 +4,3 @@
 ## Liikmed
 * Michel Marjamaa 
 * Sten Vaher
-* Rain Ilves
