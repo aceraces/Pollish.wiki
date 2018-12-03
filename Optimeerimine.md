@@ -19,11 +19,13 @@
     Mobile : 79  
     Desktop : 100  
 
-##Soovitused
+## Soovitused
 1.	Eemaldada renderdamist blokeerivad ressursid
 2.	Anda piltidele sobivad mõõtmed
 3.	Viivitada kasutamata CSS’iga
-##Probleemid
+
+
+## Probleemid
 Esiteks, me ei saanud midagi rohkemat kustutada, nagu oli soovitatud kolmandas punktis. Piltidele sobivate suuruste andmiseks andsime neile mõõtmed 50x50 ja 100x100 sinna, kuhu oli vaja. Meil on endiselt mõõtmetest tulenev error, sest me ei saa kasutada staatilist pildi suurust (see on responsiivne 100%-lisele pildi suurusele). Mis puudutab renderdamsit blokeerivaid ressursse, siis ainukene märgatav suuruse vahe tuleneb juba eelnevalt valmis tehtud js. ja .css Bootsrap ning Google failidest. Üks võimalus oleks nendest failidest täielikult loobuda ning kirjutada need iseseisvalt. Viimase ajanõudva iseloomu poolest jätame selle nii, nagu on ja loeme selle kui optimiseerituks (hetkel). Lisaks, liigutasime ühte .js faili, mis oli ainult „stats“ide all kasutuses. See tegi kõik teised lehed veidikene kiiremaks.
 
 ## Stats afterwards 
