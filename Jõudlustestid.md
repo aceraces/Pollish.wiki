@@ -9,7 +9,10 @@ Eeldame, et:
 * ajas suurenev kasutajate arv on positiivses-mittelineaarses korrelatsioonis lehtede laadimiskiirusega.
 
 ### Keskmised lehtede laadimiskiirused:
-* Home 299ms
+* [**Home**](https://ibb.co/MNR4nDv)
+* * Average: 299ms
+* * Min: 278ms
+* * Max: 374ms
 * Stats 300ms
 * About Us 300ms
 
