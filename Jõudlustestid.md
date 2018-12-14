@@ -13,11 +13,11 @@ Eeldame, et:
   * Average: 299ms
 * * Min: 278ms
 * * Max: 374ms
-* [Stats](https://ibb.co/3y4yFR5)
+* [**Stats**](https://ibb.co/3y4yFR5)
   * Average: 300ms
   * Min: 279ms
   * Max: 360ms
-* [About Us](https://ibb.co/KVWTsVX)
+* [**About Us**](https://ibb.co/KVWTsVX)
   * Average: 300ms
   * Min: 278ms
   * Max: 331ms
