@@ -25,5 +25,5 @@ Eeldame, et:
 ### Kokkuvõte
 Toetudes testitulemustele saame kinnitada järgmised hüpoteesis püsitatud punktid:
 * testi jooksul ei esinenud ühtegi tehnilist probleemi;
-* mida suurem oli hetkeline külastajate arv, seda suurem oli ka andmemahu tarbimine;
+* mida suurem oli hetkeline külastajate arv, seda suurem oli ka andmemahu tarbimine (testi alguses esinev tavapärasest suurem andmemahu tarbimine tuleneb Heroku tasuta versioonist, mistõttu ei tööta veebilehte majutav server 24/7);
 * iga lehe laadimisega kaasnes baasajakulu, mistõttu aja suurenev külastajate arv ei mõjutanud lineaarselt lehe laadimiskiirust.
