@@ -13,9 +13,14 @@ Eeldame, et:
 * Stats 300ms
 * About Us 300ms
 
-### Seos kasutajate ja andmemahu tarbimise vahel
+### Seos kasutajate arvu ja andmemahu tarbimise vahel
 **Bandwidth** (sinine), **Virtual Users active** (roheline)
 ![](https://i.ibb.co/T2PFvJP/test-name-2.png)
+
+
+### Seos kasutajate arvu ja lehtede laadimise vahel
+**Virtual User load time** (sinine), **Virtual Users active** (roheline)
+![](https://i.ibb.co/0mnpmCS/test-name-4.png)
 
 ### Kokkuvõte
 Toetudes testitulemustele saame kinnitada järgmised hüpoteesis püsitatud punktid:
