@@ -14,7 +14,7 @@ Eeldame, et:
 * About Us 300ms
 
 ### Seos kasutajate ja andmemahu tarbimise vahel
-![](https://ibb.co/xLzRCwz)
+![](https://i.ibb.co/T2PFvJP/test-name-2.png)
 
 ### Kokkuvõte
 Toetudes testitulemustele saame kinnitada järgmised hüpoteesis püsitatud punktid:
