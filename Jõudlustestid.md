@@ -10,7 +10,7 @@ Eeldame, et:
 
 ### Keskmised lehtede laadimiskiirused:
 * [**Home**](https://ibb.co/MNR4nDv)
-* * Average: 299ms
+  * Average: 299ms
 * * Min: 278ms
 * * Max: 374ms
 * Stats 300ms
