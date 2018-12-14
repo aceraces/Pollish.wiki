@@ -9,7 +9,12 @@ Eeldame, et:
 * ajas suurenev kasutajate arv on positiivses-mittelineaarses korrelatsioonis lehtede laadimiskiirusega.
 
 ### Keskmised lehtede laadimiskiirused:
-* Stats 163ms
+* Home 299ms
+* Stats 300ms
+* About Us 300ms
+
+### Seos kasutajate ja andmemahu tarbimise vahel
+![](https://ibb.co/xLzRCwz)
 
 ### Kokkuvõte
 Toetudes testitulemustele saame kinnitada järgmised hüpoteesis püsitatud punktid:
