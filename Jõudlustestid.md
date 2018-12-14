@@ -1,1 +1,17 @@
-Jõudlustestid viisime läbi teenusega [Loadimpact](https://loadimpact.com/)
+Jõudlustestid viisime läbi teenusega [Loadimpact](https://loadimpact.com/). Testid simuleerivad kümne minuti jooksul mitme kasutaja poolt tehtavaid päringuid, kus maksimaalne kasutajate arv samal ajahetkel on 30. Lehti läbitakse järgnevalt:
+Home -> Stats -> About Us. Kümnendale testiminutile lisasime juurde ühe minutilise kasutajate vähenemise perioodi, et saada paremat kinnitust leitud seostele.
+
+Hüpotees
+Eeldame, et:
+* test läbitakse ühegi probleemita;
+* ajas suurenev kasutajate arv on positiivses-lineaarses korrelatsioonis andmemahu tarbimisega;
+* ajas suurenev kasutajate arv on positiivses-mittelineaarses korrelatsioonis lehtede laadimiskiirusega.
+
+Keskmised lehtede laadimiskiirused:
+* Stats 163ms
+
+Kokkuvõte
+Toetudes testitulemustele saame kinnitada järgmised hüpoteesis püsitatud punktid:
+* testi jooksul ei esinenud ühtegi tehnilist probleemi;
+* mida suurem oli hetkeline külastajate arv, seda suurem oli ka andmemahu tarbimine;
+* iga lehe laadimisega kaasnes baasajakulu, mistõttu aja suurenev külastajate arv ei mõjutanud lineaarselt lehe laadimiskiirust.
