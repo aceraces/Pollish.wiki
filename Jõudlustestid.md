@@ -14,6 +14,7 @@ Eeldame, et:
 * About Us 300ms
 
 ### Seos kasutajate ja andmemahu tarbimise vahel
+**Bandwidth** (sinine), **Virtual Users active** (roheline)
 ![](https://i.ibb.co/T2PFvJP/test-name-2.png)
 
 ### Kokkuvõte
