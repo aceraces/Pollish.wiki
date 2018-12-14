@@ -13,8 +13,14 @@ Eeldame, et:
   * Average: 299ms
 * * Min: 278ms
 * * Max: 374ms
-* Stats 300ms
-* About Us 300ms
+* [Stats](https://ibb.co/3y4yFR5)
+  * Average: 300ms
+  * Min: 279ms
+  * Max: 360ms
+* [About Us](https://ibb.co/KVWTsVX)
+  * Average: 300ms
+  * Min: 278ms
+  * Max: 331ms
 
 ### Seos kasutajate arvu ja andmemahu tarbimise vahel
 **Bandwidth** (sinine), **Virtual Users active** (roheline)
